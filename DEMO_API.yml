@@ -3,10 +3,16 @@ spring:
     admin:
       client:
         url: http://localhost:8087
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
 management:
   endpoints:
     web:
       exposure:
         include: "*"
-        
+
 message: "This is test message from config server"
