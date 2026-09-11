@@ -2,7 +2,7 @@ spring:
   boot:
     admin:
       client:
-        url: http://localhost:8089
+        url: http://localhost:1111
 
 
 
